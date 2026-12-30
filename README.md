@@ -40,7 +40,7 @@ Four developers, one shared space.
 | Member | Focus | Profile |
 | --- | --- | --- |
 | **Aung Pyae Sone** | Full-stack web & mobile developer; Myanmar Unicode typing tools, educational platforms, and cloud systems. MSc student at the University of Computer Studies, Yangon (UCSY). | [@AungPyaeSoneUCS](https://github.com/AungPyaeSoneUCS) |
-| **Lin Pyae Sone** | Core team member · role and focus to be confirmed by the team. | [@LinPyaeSoneUCS](https://github.com/LinPyaeSoneUCS) |
+| **Lin Pyae** | Core team member · interested in building practical digital products and learning modern technologies. | [@LinPyaeUCS](https://github.com/LinPyaeUCS) |
 | **Khaing Hnin Thant** | Building in public, learning fundamentals and modern tools, and shipping small projects consistently. Based in Yangon. | [@KhaingHninThant](https://github.com/KhaingHninThant) |
 | **Nan Shwe Yamin Oo** | Java and web projects, including `poultry-farm-project` and `thadingyut-gift`. | [@NanShweYaminOo](https://github.com/NanShweYaminOo) |
 
