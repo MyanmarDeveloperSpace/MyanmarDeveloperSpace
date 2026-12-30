@@ -1,14 +1,19 @@
-# MyanmarDeveloperSpace
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MyanmarDeveloperSpace/MyanmarDeveloperSpace/main/assets/winter-header.svg" alt="MyanmarDeveloperSpace — animated winter banner with falling snow and northern lights" width="100%">
+</p>
 
-[![📍 Myanmar](https://img.shields.io/badge/%F0%9F%93%8D-Myanmar-bf4520?style=for-the-badge)](https://github.com/MyanmarDeveloperSpace)
-[![⌨️ Myanmar Typing](https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F-MyanmarTyping-2d3142?style=for-the-badge)](https://github.com/MyanmarDeveloperSpace/MyanmarTyping)
-[![🌐 Live App](https://img.shields.io/badge/%F0%9F%8C%90-myanmartypings.vercel.app-2e5aa8?style=for-the-badge)](https://myanmartypings.vercel.app/)
+<p align="center">
+  <a href="https://github.com/MyanmarDeveloperSpace"><img src="https://img.shields.io/badge/%F0%9F%93%8D-Myanmar-bf4520?style=for-the-badge" alt="Myanmar"></a>
+  <a href="https://github.com/MyanmarDeveloperSpace/MyanmarTyping"><img src="https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F-MyanmarTyping-2d3142?style=for-the-badge" alt="MyanmarTyping"></a>
+  <a href="https://myanmartypings.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90-Live%20App-2e5aa8?style=for-the-badge" alt="Live App"></a>
+  <img src="https://img.shields.io/badge/%E2%9D%84%EF%B8%8F-Winter%20Edition-7ec8e3?style=for-the-badge" alt="Winter Edition">
+</p>
 
 > **မြန်မာ နည်းပညာ အသိုင်းအဝိုင်း** — a Myanmar developer collective building practical, thoughtful software for Myanmar people and the wider developer community.
 
 ---
 
-## About the Organization
+## ❄️ About the Organization
 
 **MyanmarDeveloperSpace** is a small, Myanmar-based team of four developers who learn together and ship tools that solve real local problems — starting with Myanmar Unicode typing and language learning.
 
@@ -23,7 +28,7 @@ We care about:
 
 ---
 
-## 🚀 Featured Project
+## 🌨️ Featured Project
 
 | Project | What it does | Links |
 | --- | --- | --- |
@@ -33,7 +38,7 @@ Built with **Next.js**, **React**, **TypeScript**, and **Tailwind CSS** — inst
 
 ---
 
-## 👥 The People Behind MyanmarDeveloperSpace
+## ⛄ The People Behind MyanmarDeveloperSpace
 
 Four developers, one shared space.
 
@@ -75,5 +80,5 @@ This profile README is shared as an organizational introduction. Source code and
 ---
 
 <p align="center">
-  <sub>Built with care in Myanmar · MyanmarDeveloperSpace · 2026</sub>
+  <img src="https://raw.githubusercontent.com/MyanmarDeveloperSpace/MyanmarDeveloperSpace/main/assets/winter-footer.svg" alt="MyanmarDeveloperSpace — animated winter footer with drifting snow" width="100%">
 </p>
