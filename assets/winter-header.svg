@@ -144,8 +144,8 @@
 
   <!-- Typography -->
   <g text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-    <line x1="470" y1="76" x2="524" y2="76" stroke="#7ec8e3" stroke-opacity=".65" stroke-width="1"/>
-    <line x1="676" y1="76" x2="730" y2="76" stroke="#7ec8e3" stroke-opacity=".65" stroke-width="1"/>
+    <line x1="370" y1="76" x2="424" y2="76" stroke="#7ec8e3" stroke-opacity=".65" stroke-width="1"/>
+    <line x1="776" y1="76" x2="830" y2="76" stroke="#7ec8e3" stroke-opacity=".65" stroke-width="1"/>
     <text x="600" y="81" fill="#a9d8f5" font-size="12" letter-spacing="4">MYANMAR DEVELOPER COLLECTIVE</text>
 
     <text x="600" y="148" fill="url(#titleFill)" font-size="56" font-weight="700" letter-spacing="-1">MyanmarDeveloperSpace</text>
